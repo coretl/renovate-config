@@ -1,0 +1,7 @@
+{
+    "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+    // Do not make initial PR creating a renovate-config.json
+    "onboarding": false,
+    // Only run on repositories that contain a renovate-config.json
+    "requireConfig": true,
+}
